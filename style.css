@@ -1,0 +1,29 @@
+/* Base Resets & Colors */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; text-align: center; color: white; }
+header { background: #8e44ad; padding: 20px; }
+footer { background: #34495e; padding: 20px; }
+
+/* Float Layout Logic */
+.sidebar {
+    background: #d35400;
+    width: 25%;
+    float: left;
+    height: 70vh; /* Explicit height needed since floats don't stretch naturally */
+    padding: 20px;
+}
+
+.main-content {
+    background: #e67e22;
+    width: 75%;
+    float: left;
+    height: 70vh;
+    padding: 20px;
+}
+
+/* The CRITICAL Clearfix: Prevents the footer from breaking */
+.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
